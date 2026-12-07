@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>campus_delivery</name>
+  <version>1.0.0</version>
+  <description>Turtlesim demo of a ROS 2 campus delivery robot (Question 3c)</description>
+  <maintainer email="student@example.com">student</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>turtlesim</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
